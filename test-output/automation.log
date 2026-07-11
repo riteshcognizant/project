@@ -1,0 +1,39 @@
+2026-07-09 17:02:43 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:02:43 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:02:45 INFO  HomePage - City selected: Pune
+2026-07-09 17:02:45 INFO  SportsSteps - City selected: Pune
+2026-07-09 17:02:46 INFO  HomePage - City selected: Pune
+2026-07-09 17:02:46 INFO  SportsSteps - City selected: Pune
+2026-07-09 17:02:46 INFO  HomePage - Navigated to Events
+2026-07-09 17:02:46 INFO  SportsSteps - Navigated to Events section
+2026-07-09 17:02:47 INFO  HomePage - Navigated to Events
+2026-07-09 17:02:47 INFO  SportsSteps - Navigated to Events section
+2026-07-09 17:02:51 INFO  SportsPage - Sports filter applied for this weekend
+2026-07-09 17:02:51 INFO  SportsSteps - Weekend sports filter applied
+2026-07-09 17:02:52 INFO  SportsPage - Sports filter applied for this weekend
+2026-07-09 17:02:52 INFO  SportsSteps - Weekend sports filter applied
+2026-07-09 17:02:54 INFO  SportsPage - Scraped 2 events.
+2026-07-09 17:02:54 INFO  SportsSteps - Sports events sorted by lowest price:
+2026-07-09 17:02:54 INFO  SportsSteps - The Day Shift : Edition 2.0 - ₹200 onwards
+2026-07-09 17:02:54 INFO  SportsSteps - Purple Hour - ₹1000
+2026-07-09 17:02:54 INFO  SportsSteps - Total events: 2
+2026-07-09 17:02:56 INFO  SportsPage - Scraped 3 events.
+2026-07-09 17:02:56 INFO  SportsSteps - Sports events sorted by lowest price:
+2026-07-09 17:02:56 INFO  SportsSteps - Bass Tapri Vol.2 ft. Nu.Sense, Drēokt, Beeptya & Rumi - ₹399 onwards
+2026-07-09 17:02:56 INFO  SportsSteps - Pyar N' Stuff - Pune Show - ₹699
+2026-07-09 17:02:56 INFO  SportsSteps - Purple Hour - ₹1000
+2026-07-09 17:02:56 INFO  SportsSteps - Total events: 3
+2026-07-09 17:02:58 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:03:00 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:03:01 INFO  HomePage - Navigated to Movies
+2026-07-09 17:03:02 INFO  HomePage - Navigated to Movies
+2026-07-09 17:03:03 INFO  MoviesPage - Languages found: 10
+2026-07-09 17:03:04 INFO  MoviesPage - Languages found: 10
+2026-07-09 17:03:07 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:03:08 INFO  LoginPage - Mobile sign-in modal is open
+2026-07-09 17:03:08 INFO  SignInSteps - Continuing from current page
+2026-07-09 17:03:08 INFO  SignInSteps - Entered invalid mobile: 1234567890
+2026-07-09 17:03:09 INFO  SignInSteps - Captured error message: "Please enter a valid mobile number."
+2026-07-09 17:03:09 INFO  LoginPage - Mobile sign-in modal is open
+2026-07-09 17:03:09 INFO  SignInSteps - Entered invalid mobile: 1234567890
+2026-07-09 17:03:09 INFO  SignInSteps - Captured error message: "Please enter a valid mobile number."
