@@ -1,2 +1,2 @@
 # project
-selenium project
+selenium projects
